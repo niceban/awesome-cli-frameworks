@@ -285,6 +285,8 @@ etc.
 
 - [Typer](https://typer.tiangolo.com/) : Library for building CLI applications that users will love using and developers will love creating. It's intended to be the FastAPI of CLIs.
 
+- [claude-node](https://github.com/claw-army/claude-node) : Python library that drives Claude Code CLI as a long-lived subprocess via stream-json for persistent AI assistant sessions.
+
 ## [Ruby](https://www.ruby-lang.org/)
 
 - [dry-ruby](https://github.com/dry-rb/dry-cli) : General purpose Command Line Interface (CLI) framework for Ruby.
